@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adimas Pangestu Azidan Rizqi | Idan Dev</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a href="#home" class="logo"><b>&lt;/&gt;</b><span data-alias>Idan Dev</span></a>
+    <button id="burger" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <ul class="menu">
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#skill">Skill</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <span class="tag">Pelajar Web Development</span>
+      <h1>Hai, gue <span data-nick>Jidan</span><small><span data-name>Adimas Pangestu Azidan Rizqi</span></small></h1>
+      <p>Gue lagi belajar bikin website, satu baris kode demi satu baris.</p>
+      <div class="btns">
+        <a class="btn fill" href="#proyek">Lihat Proyek</a>
+        <a class="btn" href="#kontak">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="visual">
+      <div class="circle" id="foto">J</div>
+<pre><i>const</i> developer = {
+  nama: <em>"Jidan"</em>,
+  alias: <em>"Idan Dev"</em>,
+  skill: [<em>"HTML"</em>, <em>"CSS"</em>, <em>"JS"</em>],
+  status: <em>"Masih belajar"</em>
+};</pre>
+    </div>
+  </div>
+</section>
+
+<section id="tentang">
+  <div class="wrap about">
+    <div>
+      <h2>Tentang saya</h2>
+      <p>Halo! Nama gue <span data-name>Adimas Pangestu Azidan Rizqi</span>, biasa dipanggil <span data-nick>Jidan</span>. Gue pelajar yang lagi mendalami Web Development, mulai dari dasar HTML, CSS, dan JavaScript. Target gue sekarang: bikin proyek pertama sampai jadi.</p>
+    </div>
+    <div class="facts">
+      <div class="card"><strong>Pelajar</strong><p>Status sekarang</p></div>
+      <div class="card"><strong>Web Dev</strong><p>Bidang belajar</p></div>
+      <div class="card"><strong>3</strong><p>Skill dasar</p></div>
+      <div class="card"><strong data-alias>Idan Dev</strong><p>Alias</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skill">
+  <div class="wrap">
+    <h2>Skill yang gue pelajari</h2>
+    <div class="grid">
+      <div class="card"><span class="icon" style="background:#e44d26">5</span><h3>HTML</h3><p>Menyusun struktur dan isi halaman.</p><span class="tag">Dasar</span></div>
+      <div class="card"><span class="icon" style="background:#1572b6">3</span><h3>CSS</h3><p>Mengatur warna, layout, dan tampilan responsif.</p><span class="tag">Dasar</span></div>
+      <div class="card"><span class="icon" style="background:#f7df1e;color:#111">JS</span><h3>JavaScript</h3><p>Bikin halaman bisa merespons klik dan input.</p><span class="tag">Dasar</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="proyek">
+  <div class="wrap">
+    <h2>Proyek</h2>
+    <p style="text-align:center;margin:-10px 0 28px">Belum ada proyek yang selesai. Ini rencana latihan gue.</p>
+    <div class="grid" id="projects"></div>
+  </div>
+</section>
+
+<section id="kontak" class="contact">
+  <div class="wrap">
+    <h2>Kontak</h2>
+    <p>Mau ngobrol, kasih saran, atau belajar bareng? Sapa aja.</p>
+    <div class="btns" id="links"></div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> <span data-alias>Idan Dev</span>. Dibuat dengan HTML, CSS, dan JavaScript.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
